@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Djibal Ramazani · Project demos</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>Djibal Ramazani</strong><span>iOS & web development</span></header>
+<main>
+<section>
+<small>01 &nbsp; / &nbsp; iOS behaviour</small>
+<h1>RefugeGuide</h1>
+<p>What happens to saved guidance when an editor withdraws it?</p>
+<div class="surface" id="mobile">
+<div class="phone">
+<div class="bar">Saved guides <span id="network">Online</span></div>
+<div class="card" id="guide"><b>Finding a home</b><p>Sample housing guide</p></div>
+<div class="card" id="removed" hidden><b>Guide withdrawn</b><p>The saved copy is unavailable.</p></div>
+</div></div>
+<div class="controls"><button id="withdraw">Withdraw</button><button id="restart">Reopen offline</button><button id="reset">Reset</button></div>
+<p role="status" id="notice">Try withdrawing the guide, then reopen offline.</p>
+</section>
+<section>
+<small>02 &nbsp; / &nbsp; Web accessibility</small>
+<h1>RefugeGuide-Web</h1>
+<p>Can readers switch language without losing their place?</p>
+<div class="surface" id="web">
+<div class="sheet">
+<div class="bar">For Refugees <span id="lang">EN</span></div>
+<div id="translation" aria-live="polite">
+<b id="topic"></b><p id="detail"></p>
+</div>
+</div></div>
+<div class="controls"><button id="next">Next topic</button><button id="switch" lang="fr">Français</button></div>
+<p>Change the topic, then switch between English and French.</p>
+</section>
+<section>
+<small>03 &nbsp; / &nbsp; Interaction design</small>
+<h1>OrbitalTech</h1>
+<p>How can a moving brand mark respect a visitor’s motion settings?</p>
+<div class="surface" id="space">
+<svg viewBox="0 0 300 210" role="img" aria-label="Illustrative planet with a tilted orbit">
+<defs><radialGradient id="light" cx=".28" cy=".2" r=".75"><stop stop-color="#fff5ce"/><stop offset=".35" stop-color="#ffac78"/><stop offset=".8" stop-color="#b74d78"/><stop offset="1" stop-color="#46265b"/></radialGradient></defs>
+<g transform="rotate(-24 150 105)" fill="none" stroke="#fddcc4">
+<ellipse cx="150" cy="105" rx="120" ry="33"/>
+<circle cx="150" cy="105" r="63" fill="url(#light)" stroke="none"/>
+<path d="M30 105a120 33 0 0 0 240 0"/>
+<circle id="moon" r="5" cx="30" cy="105" fill="white"/></g></svg>
+<strong>OrbitalTech</strong></div>
+<div class="controls"><button id="motion">Pause orbit</button></div>
+<p id="motionState" role="status"></p>
+</section>
+</main>
+<footer>Independent portfolio demos · Fictional content · No personal data or live services</footer>
+<script src="demo.js"></script>
+</html>
